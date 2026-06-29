@@ -1,0 +1,28 @@
+IST MatchHub v5 - Quick Start
+
+1. Open IST_MatchHub_Colab_Launcher.ipynb in Google Colab.
+2. Upload ist_matchhub_prototype_v5.zip when prompted.
+3. Run the cells from top to bottom.
+4. Use Launch option A: Cloudflare Tunnel.
+5. Open the trycloudflare.com link.
+
+Recommended demo settings:
+- Matching mode: Capacity mode — recommended
+- NLP engine: Simple + reliable: TF-IDF
+- Scoring preset: Interest-first mentoring
+- Use included sample files: On
+- Large data mode: Off
+
+To adjust the model:
+- Open the sidebar.
+- Choose a scoring preset.
+- Click Apply preset.
+- Use Tweak scoring weights to raise/lower signals.
+- Click Save preset to save the current settings.
+- Click Download preset if you want to reuse the settings later.
+
+Best feedback-based setting:
+Use Interest-first mentoring if shared student/alumni interests should matter more than major.
+
+Large data note:
+Leave Large data mode off for small pilots. Turn it on if future spreadsheets create hundreds of thousands of possible student-alumni pairs.
